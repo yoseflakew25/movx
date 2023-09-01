@@ -4,14 +4,15 @@
   "license": "MIT",
   "author": "Julius Guevarra",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc && vite build && cd dist && cp index.html 200.html",
+    "dev": "node init && vite",
+    "build": "node init && tsc && vite build && cd dist && cp index.html 200.html",
     "serve": "vite preview"
   },
   "dependencies": {
     "@types/webfontloader": "^1.6.32",
     "axios": "^0.21.1",
     "history": "4.10.0",
+    "node-fetch": "^3.3.2",
     "normalize.css": "^8.0.1",
     "prop-types": "^15.7.2",
     "react": "^17.0.2",
