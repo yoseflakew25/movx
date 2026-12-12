@@ -4,8 +4,8 @@
   "license": "MIT",
   "author": "Julius Guevarra",
   "scripts": {
-    "dev": "node init && vite",
-    "build": "node init && tsc && vite build && cd dist && cp index.html 200.html",
+    "dev": "vite",
+    "build": "tsc && vite build && cd dist && cp index.html 200.html",
     "serve": "vite preview"
   },
   "dependencies": {
